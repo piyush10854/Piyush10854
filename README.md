@@ -8,6 +8,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,45:243B80,75:6C38A8,100:00C9B7&height=220&section=header&text=Piyush%20Pandey&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=CODE%20%7C%20BUILD%20%7C%20LEARN%20%7C%20GROW&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Futuristic blue, purple and teal developer banner"/>
 
+<div align="center">
+  <img src="./github-banner.png"
+       alt="Piyush Pandey — Code, Build, Learn, Grow"
+       width="100%">
+</div>
+
+<br>
+
 # Hey there, I'm Piyush 👋
 
 ### 💻 Aspiring Software Developer | 🤖 AI/ML Learner | 🌍 Open-Source Contributor
