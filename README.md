@@ -7,12 +7,10 @@
 <div align="center">
 
 <div align="center">
-  <img src="./github-banner.png"
-       alt="Piyush Pandey — Code, Build, Learn, Grow"
+  <img src="./github-banner-ultra-animated.gif"
+       alt="Piyush Pandey — Animated Developer Banner"
        width="100%">
 </div>
-
-<br>
 
 # Hey there, I'm Piyush 👋
 
